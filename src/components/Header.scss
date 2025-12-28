@@ -1,0 +1,41 @@
+.header-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1rem;
+
+  .nav-left, .nav-right {
+    flex: 1;
+    display: flex;
+    align-items: center;
+  }
+
+  .nav-right {
+    justify-content: flex-end;
+  }
+}
+
+.nav-list {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex: 0 1 auto; /* 중앙을 차지하도록 설정 */
+  justify-content: center;
+}
+
+.nav-item {
+  margin: 0 15px; /* 양쪽 간격으로 변경하여 균형 유지 */
+}
+
+.theme-toggle-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text-color);
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

@@ -1,0 +1,131 @@
+.home-container {
+  padding: 4rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  min-height: 80vh; /* 화면 높이의 상당 부분을 차지하도록 설정 */
+
+  .top-section {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    margin-bottom: 3rem;
+
+    .profile-section {
+      flex-shrink: 0;
+
+      .profile-image-wrapper {
+        width: 180px;
+        height: 180px;
+        border-radius: 50%;
+        overflow: hidden;
+        border: 4px solid var(--text-color);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: var(--background-color);
+
+        .profile-placeholder {
+          font-size: 180px;
+          color: var(--text-color);
+        }
+
+        .profile-image {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+      }
+    }
+
+    .content-wrapper {
+      h1 {
+        font-size: 3.5rem;
+        margin: 0 0 0.5rem 0;
+      }
+
+      p {
+        font-size: 1.3rem;
+        color: var(--secondary-text-color);
+        margin: 0;
+      }
+    }
+  }
+
+  .tech-stack {
+    h2 {
+      margin-bottom: 1.5rem;
+      font-size: 1.8rem;
+    }
+
+    .tech-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-start;
+      gap: 0.8rem;
+      list-style: none;
+      padding: 0;
+
+      .tech-item {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.5rem 1rem;
+        border-radius: 20px;
+        background-color: var(--text-color);
+        color: var(--background-color);
+        font-weight: 600;
+        font-size: 0.9rem;
+        transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+        cursor: default;
+
+        .tech-icon {
+          font-size: 1.2rem;
+          display: flex;
+          align-items: center;
+        }
+
+        &:hover {
+          transform: translateY(-3px);
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+      }
+    }
+  }
+}
+
+/* 모바일 대응 */
+@media (max-width: 768px) {
+  .home-container {
+    padding: 1rem;
+
+    .top-section {
+      flex-direction: column;
+      text-align: center;
+      gap: 1.5rem;
+
+      .profile-section {
+        .profile-image-wrapper {
+          width: 150px;
+          height: 150px;
+          
+          .profile-placeholder {
+            font-size: 150px;
+          }
+        }
+      }
+
+      .content-wrapper {
+        h1 {
+          font-size: 2.5rem;
+        }
+      }
+    }
+
+    .tech-list {
+      justify-content: center;
+    }
+  }
+}
